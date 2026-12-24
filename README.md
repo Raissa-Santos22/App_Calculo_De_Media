@@ -14,10 +14,11 @@ com base nas 4 notas e limite de faltas.
 - Retorno de mensagem: aluno aprovado ou retido
 
 ## 🛠 Tecnologias
-- Java 
-- Android Studio 
-- Lógica de programação com condicionais
-- Manipulação de entradas do usuário
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="65" height="65" alt="Java"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="65" height="65" alt="Android Studio"/>
+</p>
 
 ## 📚 Aprendizados
 - Cálculo de média
