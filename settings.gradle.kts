@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ETIM PAM I Raissa Calculo de Media"
+rootProject.name = "App Calculo de Media"
 include(":app")
