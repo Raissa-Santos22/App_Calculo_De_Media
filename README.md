@@ -20,6 +20,11 @@ com base nas 4 notas e limite de faltas.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="65" height="65" alt="Android Studio"/>
 </p>
 
+## Demonstração :
+<p align="center">
+  <img src="screenshots/tela_calculo.jpeg" height = "400">
+</p>
+
 ## 📚 Aprendizados
 - Cálculo de média
 - Validação de regras de negócio
